@@ -1,0 +1,14 @@
+# Swift / SwiftPM build artifacts
+.build/
+DerivedData/
+*.xcuserstate
+**/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Tuist-generated project for local-path consumers
+Derived/
+*.xcodeproj/
+
+Package.resolved
